@@ -1,0 +1,67 @@
+# This is a configuration file for ProGuard.
+# https://www.guardsquare.com/en/products/proguard/manual/usage
+
+# Specifies the minimum Android API level that the application is compatible with.
+# This setting is required for newer versions of the Android Gradle plugin.
+# If you don't specify this, the plugin will default to the oldest version of Android
+# that it can support, which may result in your app being incompatible with newer devices.
+# Change the number to the minimum API level that your app requires.
+-target 30
+
+# Specifies the location of the Android SDK.
+# This setting is required for newer versions of the Android Gradle plugin.
+# Change the path to match the location of your Android SDK.
+#sdk.dir=/path/to/android/sdk
+
+# Specifies the location of the input APK file.
+-injars app/build/outputs/apk/release/app-release-unsigned.apk
+
+# Specifies the location of the output APK file.
+-outjars app/build/outputs/proguard/release/app-release-obfuscated.apk
+
+# Specifies the location of the ProGuard configuration file.
+# Change the path to match the location of your ProGuard configuration file.
+# If you're using the default ProGuard configuration file, you don't need to specify this.
+# include /path/to/proguard-rules.pro
+
+# Enables optimization of the input code.
+# This can significantly reduce the size of the output APK.
+-optimize
+
+# Enables obfuscation of the input code.
+# This renames classes, methods, and fields in the input code to make it more difficult to read.
+-obfuscate
+
+# Specifies the level of obfuscation that should be used.
+# This setting controls the amount of renaming that is performed on the input code.
+# Valid values are 'none', 'optimization', 'obfuscation', and 'all'.
+# The default value is 'all'.
+-obfuscationdictionary /path/to/obfuscation-dictionary.txt
+-classobfuscationdictionary /path/to/class-obfuscation-dictionary.txt
+-packageobfuscationdictionary /path/to/package-obfuscation-dictionary.txt
+-obfuscationdictionary /path/to/obfuscation-dictionary2.txt
+-classobfuscationdictionary /path/to/class-obfuscation-dictionary2.txt
+-packageobfuscationdictionary /path/to/package-obfuscation-dictionary2.txt
+-obfuscationdictionary /path/to/obfuscation-dictionary3.txt
+-classobfuscationdictionary /path/to/class-obfuscation-dictionary3.txt
+-packageobfuscationdictionary /path/to/package-obfuscation-dictionary3.txt
+
+# Specifies the level of optimization that should be used.
+# This setting controls the amount of optimization that is performed on the input code.
+# Valid values are 'none', 'aggressive', and 'maximum'.
+# The default value is 'maximum'.
+-optimizationpasses 5
+
+# Specifies the set of libraries that should be included in the output APK.
+# This setting is required if the application uses any external libraries.
+# Change the paths to match the locations of your external libraries.
+# -libraryjars /path/to/library1.jar
+# -libraryjars /path/to/library2.jar
+# -libraryjars /path/to/library3.jar
+
+# Specifies the set of options that should be passed to the JVM when running ProGuard.
+# These options can be used to control the amount of memory that is allocated to ProGuard,
+# or to specify other JVM-specific settings.
+# Change the values to match your requirements.
+# -
+

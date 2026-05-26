@@ -1,0 +1,59 @@
+#ifndef NATIVESURFACE_TOUCH_H
+#define NATIVESURFACE_TOUCH_H
+// 加密频道: https://t.me/A_Protect
+// 破解频道: https://t.me/abcdefgjh666
+// 加密QQ群: 1101741141
+// 开源人: abcdefgjh
+
+
+#include <cstdio>
+#include <cstdlib>
+#include <sys/uio.h>
+#include <sys/types.h>
+#include <sys/syscall.h>
+#include <sys/mman.h>
+#include <dirent.h>
+#include <fcntl.h>
+#include <unistd.h>
+#include <pthread.h>
+#include <cmath>
+#include <cstdint>
+#include <cstring>
+#include <cerrno>
+#include <linux/input.h>
+#include <linux/uinput.h>
+#include <ctime>
+#include <string>
+#include "draw.h"
+
+struct Vector2 {
+    Vector2(float x, float y) {
+        this->x = x;
+        this->y = y;
+    }
+    Vector2() {}
+    float x;
+    float y;
+    bool operator == (const Vector2 &t) const {
+        if ( this->x == t.x && this->y == t.y ) return true;
+        return false;
+    }
+    bool operator != (const Vector2 &t) const {
+        if ( this->x != t.x || this->y != t.y ) return true;
+        return false;
+    }
+};
+
+extern Vector2 point;
+extern Vector2 point2;
+extern ImVec2 Pos;
+extern int winWidth;
+extern int winHeith;
+extern float inttouchx;
+extern float inttouchy;
+void Touch_Init(int *retX, int *retY);
+void Touch_Down(int id,int x, int y);
+void Touch_Move(int id,int x, int y);
+void Touch_Up(int id);
+
+#endif

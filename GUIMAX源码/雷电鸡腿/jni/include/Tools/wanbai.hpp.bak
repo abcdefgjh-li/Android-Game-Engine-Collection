@@ -1,0 +1,151 @@
+#include <iostream>
+#include <fstream>
+#include <sstream>
+#include <vector>
+#include <string>
+#include <cstring>
+#include <fcntl.h>
+#include <unistd.h>
+#include <sys/ioctl.h>
+
+using namespace std;
+
+class CDriver {
+private:
+    int fd;
+    pid_t pid;
+
+    typedef struct _COPY_MEMORY {
+        pid_t pid;
+        uintptr_t addr;
+        void* buffer;
+        size_t size;
+    } COPY_MEMORY, *PCOPY_MEMORY;
+
+    typedef struct _MODULE_BASE {
+        pid_t pid;
+        char* name;
+        uintptr_t base;
+    } MODULE_BASE, *PMODULE_BASE;
+
+    enum OPERATIONS {
+        OP_INIT_KEY = 0x800,
+        OP_READ_MEM = 0x801,
+        OP_WRITE_MEM = 0x802,
+        OP_MODULE_BASE = 0x803,
+    };
+
+    char* getDriverPath() {	
+        ifstream procMiscFile("/proc/misc");
+        if (!procMiscFile.is_open()) {
+            cout << "Failed to open /proc/misc file." << endl;
+            return nullptr;
+        }
+
+        string line;
+        getline(procMiscFile, line); // 读取第一行
+        procMiscFile.close();
+
+        istringstream iss(line);
+        string deviceNumber, deviceName;
+        iss >> deviceNumber >> deviceName;
+
+		if (deviceName == "usb_accessory") {
+			cout << "Failed to open /proc/misc file." << endl;
+            return nullptr;
+		}
+		
+        string DevName = "/dev/";
+        DevName += deviceName;
+
+        return strdup(DevName.c_str());
+    }
+
+public:
+    CDriver() : fd(-1), pid(0) {
+        char* deviceName = getDriverPath();
+        fd = open(deviceName, O_RDWR);
+		
+        if (fd == -1) {
+            cout << "[-] Failed to open driver." << endl;
+			free(deviceName);
+            exit(0);
+        } else {
+			printf("\n内核驱动:%s\n", deviceName);
+		}
+		
+		free(deviceName);
+    }
+
+    ~CDriver() {
+        if (fd > 0)
+            close(fd);
+    }
+
+    void initialize(pid_t pid) {
+        this->pid = pid;
+    }
+
+    bool initKey(const char* key) {
+        if (ioctl(fd, OP_INIT_KEY, key) != 0) {
+            return false;
+        }
+        return true;
+    }
+
+    bool read(uintptr_t addr, void* buffer, size_t size) {
+        COPY_MEMORY cm;
+        cm.pid = this->pid;
+        cm.addr = addr;
+        cm.buffer = buffer;
+        cm.size = size;
+
+        if (ioctl(fd, OP_READ_MEM, &cm) != 0) {
+            return false;
+        }
+        return true;
+    }
+
+    bool write(uintptr_t addr, void* buffer, size_t size) {
+        COPY_MEMORY cm;
+        cm.pid = this->pid;
+        cm.addr = addr;
+        cm.buffer = buffer;
+        cm.size = size;
+
+        if (ioctl(fd, OP_WRITE_MEM, &cm) != 0) {
+            return false;
+        }
+        return true;
+    }
+
+    template <typename T>
+    T read(uintptr_t addr) {
+        T res;
+        if (this->read(addr, &res, sizeof(T)))
+            return res;
+        return {};
+    }
+
+    template <typename T>
+    bool write(uintptr_t addr, T value) {
+        return this->write(addr, &value, sizeof(T));
+    }
+
+    uintptr_t getModuleBase(const char* name) {
+        MODULE_BASE mb;
+        mb.pid = this->pid;
+        mb.name = strdup(name);
+
+        if (ioctl(fd, OP_MODULE_BASE, &mb) != 0) {
+            free(mb.name);
+            return 0;
+        }
+		
+        uintptr_t base = mb.base;
+        free(mb.name);
+        return base;
+    }
+};
+
+static CDriver* driver = new CDriver();

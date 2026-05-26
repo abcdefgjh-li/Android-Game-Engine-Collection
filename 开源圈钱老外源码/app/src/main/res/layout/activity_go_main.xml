@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	android:orientation="vertical"
+	android:layout_width="match_parent"
+	android:layout_height="match_parent"
+	android:gravity="center_vertical"
+	android:background="#fafcff">
+	
+
+	<LinearLayout
+		android:layout_width="match_parent"
+		android:layout_height="match_parent">
+		
+		<LinearLayout
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content"
+			android:gravity="center"
+			android:orientation="vertical"
+			android:layout_marginTop="15dp">
+			
+			<ImageView
+				android:id="@+id/tgImg"
+				android:layout_width="200dp"
+				android:layout_height="200dp"
+				android:src="@drawable/stark"/>
+			
+			<TextView
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:text="Authentication credential"
+				android:textColor="#2190ff"
+				android:textSize="15sp"
+				android:textStyle="normal"/>
+
+			<LinearLayout
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:orientation="vertical"
+				android:gravity="center"
+				android:layout_marginTop="30dp">
+				
+				<EditText
+					android:id="@+id/edittext"
+					android:typeface="monospace"
+					android:hint="Credential"
+					android:textColorHint="#9Abdbdbd"
+					android:textColor="#000000"
+					android:textSize="13sp"
+					android:textStyle="normal"
+					android:paddingTop="22dp"
+					android:paddingBottom="22dp"
+					android:paddingLeft="15dp"
+					android:gravity="center|left"
+					android:layout_marginLeft="16dp"
+					android:layout_marginRight="16dp"
+					android:background="@drawable/rounedit"
+					android:layout_width="match_parent"
+					android:layout_height="match_parent" />
+				<Button
+					android:id="@+id/login"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					android:backgroundTint="@color/purple_200"
+					android:text="Login"
+					android:textColor="#FFFFFF"
+					android:gravity="center"
+					android:layout_marginTop="30dp">
+				</Button>
+			</LinearLayout>
+
+		</LinearLayout>
+
+	</LinearLayout>
+	
+</LinearLayout>
+

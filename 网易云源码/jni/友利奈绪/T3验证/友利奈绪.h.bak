@@ -1,0 +1,9 @@
+static char BQAQSQEQ[128] = {"fl6PcWJnS8/CmozRw2XA9+BZUV4gYsIKELDHybaiqNGvdTukpFxtrMhj3Q0e15O7"};//BASE64
+#include "T3/T3验证.h"
+static char s[64];
+static bool isLogin = true;
+
+char *appkey = "2284c5ba3b869991bea541ee77e2c958";
+char *解绑调用码 = "99B3933318863F15";
+char *登录调用码 = "8566A8548F311E30";
+char *公告调用码 = "D5ADE466252CBA7A";

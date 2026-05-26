@@ -1,0 +1,7 @@
+{
+    "files.associations": {
+        "fstream": "cpp",
+        "xlocmes": "cpp",
+        "functional": "cpp"
+    }
+}

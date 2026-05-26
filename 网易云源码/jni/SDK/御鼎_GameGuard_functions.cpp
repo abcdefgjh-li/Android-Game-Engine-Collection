@@ -1,0 +1,44 @@
+// 加密频道: https://t.me/A_Protect
+// 破解频道: https://t.me/abcdefgjh666
+// 加密QQ群: 1101741141
+// 开源人: abcdefgjh
+
+// 和平精英 SDK Creator: - @YuDing91
+// Telegram Channel: - @YuDing78
+// 生成时间 2026-01-28 16:26:16
+ 
+#include "../SDK.hpp"
+
+namespace SDK
+{
+//---------------------------------------------------------------------------
+//Functions
+//---------------------------------------------------------------------------
+
+// Function GameGuard.GameGuardBPLibrary.ScanMaliciousInfo
+// (Final, Native, Static, Public, BlueprintCallable)
+// Parameters:
+// struct FString                 ReturnValue                    (Parm, OutParm, ZeroConstructor, ReturnParm)
+
+struct FString UGameGuardBPLibrary::ScanMaliciousInfo()
+{
+	static UFunction *pFunc = 0;
+	if (!pFunc)
+		pFunc  = UObject::FindObject<UFunction>("Function GameGuard.GameGuardBPLibrary.ScanMaliciousInfo");
+
+	UGameGuardBPLibrary_ScanMaliciousInfo_Params params;
+
+	auto flags = pFunc->FunctionFlags;
+	pFunc->FunctionFlags |= 0x400;
+
+	static auto defaultObj = StaticClass()->GetDefaultObject();
+	defaultObj->ProcessEvent(pFunc, &params);
+
+	pFunc->FunctionFlags = flags;
+
+	return params.ReturnValue;
+}
+
+
+}
+

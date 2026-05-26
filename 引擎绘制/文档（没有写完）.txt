@@ -1,0 +1,21 @@
+游戏的渲染窗口
+class AHUD : public AActor
+Class: HUD.Actor.Object
+需要使用	class UCanvas* Canvas;类    
+游戏绘图窗口函数   
+// Function Engine.HUD.ReceiveDrawHUD
+struct AHUD_ReceiveDrawHUD_Params
+{
+	int                                                SizeX;                                                    // (Parm, ZeroConstructor, IsPlainOldData)
+	int                                                SizeY;                                                    // (Parm, ZeroConstructor, IsPlainOldData)
+};
+
+通过获取游戏的AHUD类进行寻找到UCancas*Canvas
+然后进行获取游戏渲染窗口AHUD_ReceiveDrawHUD_Params
+获取之后进行获取Canvas类进行绘图
+//// AUD  =ReceiveDrawHUD
+////Class: HUD.Actor.Object -->(创建的画布)-->AUD-->class UCanvas*Canvas;
+UCanvas *Canvas = HUD->Canvas;
+
+游戏绘图
+Class: Canvas.Object

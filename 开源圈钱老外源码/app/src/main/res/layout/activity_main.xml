@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	android:layout_width="match_parent"
+	android:layout_height="match_parent"
+	android:background="#FFC2C2C2"
+	android:fitsSystemWindows="true"
+	android:layout_gravity="center"
+	android:orientation="vertical"
+	>
+
+	<LinearLayout
+		android:layout_width="match_parent"
+		android:layout_height="match_parent"
+		android:layout_weight="3"
+		android:gravity="center"
+		android:orientation="vertical"
+		android:padding="10dp"
+		android:visibility="visible">
+
+		<TextView
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content"
+			android:gravity="center"
+			android:text="Verifying the Connection with Server"
+			android:textColor="#000000"
+			android:textSize="14sp"
+			android:textStyle="normal"/>
+
+		<TextView
+			android:id="@+id/prog_text"
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content"
+			android:layout_marginTop="10dp"
+			android:gravity="center"
+			android:text="(1/10)"
+			android:visibility="gone"/>
+
+		<ProgressBar
+			android:id="@+id/progressBar"
+			style="?android:attr/progressBarStyleHorizontal"
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content"
+			android:layout_marginLeft="30dp"
+			android:layout_marginTop="10dp"
+			android:layout_marginRight="30dp"
+			android:visibility="gone"/>
+
+	</LinearLayout>
+
+	<LinearLayout
+		android:layout_width="match_parent"
+		android:layout_height="match_parent"
+		android:layout_weight="2"
+		android:orientation="vertical"
+		android:paddingLeft="30dp"
+		android:paddingRight="30dp"
+		android:gravity="center"
+		android:visibility="visible">
+
+		<ListView
+			android:id="@+id/list_start_info"
+			android:layout_width="match_parent"
+			android:layout_height="match_parent"/>
+
+	</LinearLayout>
+
+	<LinearLayout
+		android:visibility="visible"
+		android:layout_width="match_parent"
+		android:layout_height="match_parent"
+		android:layout_weight="3"
+		android:gravity="center"
+		android:orientation="vertical"
+		android:layout_margin="10dp">
+
+		<TextView
+			android:id="@+id/go_app"
+			android:layout_width="wrap_content"
+			android:layout_height="wrap_content"
+			android:paddingLeft="20dp"
+			android:paddingTop="10dp"
+			android:paddingRight="20dp"
+			android:paddingBottom="10dp"
+			android:text="Skillz Gui"
+			android:textColor="#FF000000"/>
+
+	</LinearLayout>
+
+</LinearLayout>
+

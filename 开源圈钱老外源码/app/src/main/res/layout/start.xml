@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	android:orientation="vertical"
+	android:layout_width="match_parent"
+	android:layout_height="match_parent"
+	android:gravity="center_vertical"
+	android:layout_gravity="center"
+	android:background="#FFFFFF">
+
+	<LinearLayout
+		android:layout_width="match_parent"
+		android:layout_height="wrap_content"
+		android:layout_margin="40dp">
+
+	</LinearLayout>
+
+	<TextView
+		android:layout_marginTop="30dp"
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content"
+		android:layout_gravity="center"
+		android:text="Termination point"
+		android:textColor="#737373"
+		android:textSize="15sp"
+		android:textStyle="normal"/>
+
+	<TextView
+		android:id="@+id/exps"
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content"
+		android:layout_gravity="center"
+		android:text="Best Protection"
+		android:textColor="#eb4034"
+		android:textSize="12sp"
+		android:textStyle="normal"/>
+
+	<LinearLayout
+		android:layout_width="match_parent"
+		android:layout_height="match_parent">
+
+		<LinearLayout
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content"
+			android:gravity="center"
+			android:orientation="vertical">
+
+			<LinearLayout
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:orientation="horizontal"
+				android:gravity="center"
+				android:layout_marginTop="30dp">
+
+				<LinearLayout
+					android:id="@+id/activitygomainButton1"
+					android:layout_height="180dp"
+					android:layout_width="185dp"
+					android:gravity="center"
+					android:background="@drawable/oneee"
+					android:orientation="vertical">
+
+				</LinearLayout>
+
+				<LinearLayout
+					android:visibility="gone"
+					android:id="@+id/stopButton"
+					android:layout_height="180dp"
+					android:layout_width="185dp"
+					android:gravity="center"
+					android:background="@drawable/oneee1"
+					android:orientation="vertical">
+
+				</LinearLayout>
+
+			</LinearLayout>
+
+			<LinearLayout
+				android:id="@+id/activitymainLinearLayout1"
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:gravity="center"
+				android:orientation="vertical">
+
+				<LinearLayout
+					android:orientation="horizontal"
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:padding="10dp"
+					android:gravity="center">
+
+					<Spinner
+						android:textColor="#FFFFFF"
+						android:textColorHint="#FFFFFF"
+						android:textColorPrimary="#FFFFFF"
+						android:id="@+id/spinner"
+						android:layout_width="180dp"
+						android:layout_height="40dp"
+						android:popupBackground="#FFFFFF"
+						android:gravity="center"
+						android:background="@drawable/bg"/>
+					
+				</LinearLayout>
+
+			</LinearLayout>
+			
+			<LinearLayout
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:gravity="center|bottom"
+				android:layout_marginTop="250dp"
+				android:orientation="vertical">
+
+				<ImageView
+					android:id="@+id/tgImg"
+					android:layout_width="100dp"
+					android:layout_height="100dp"
+					android:onClick="help"
+					android:src="@drawable/telegram"/>
+
+				<TextView
+					android:id="@+id/joinText"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					android:text="Skillz Gui             		  Loader - India"
+					android:layout_margin="5dp"
+					android:textColor="#737373"
+					android:textSize="15sp"
+					android:textStyle="normal"/>
+
+			</LinearLayout>
+
+		</LinearLayout>
+
+	</LinearLayout>
+
+</LinearLayout>
+

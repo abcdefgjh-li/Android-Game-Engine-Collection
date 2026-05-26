@@ -1,0 +1,9 @@
+# view AndroidManifest.xml #generated:58
+-keep class com.Skillz.imGui.MainActivity { <init>(...); }
+
+# view AndroidManifest.xml #generated:73
+-keep class com.Skillz.imGui.StartFloat { <init>(...); }
+
+# onClick res/layout/start.xml #generated:114
+-keepclassmembers class * { *** help(...); }
+

@@ -1,0 +1,23 @@
+*.o
+*.so
+*.apk
+*.aar
+*.dex
+*.obj
+*.lib
+*.dll
+*.exe
+*.out
+*.a
+*.zip
+*.7z
+*.rar
+/libs/
+/obj/
+/.codegraph/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+# 排除大于100MB的文件（通过脚本动态添加）

@@ -1,0 +1,7 @@
+Executable : C:\Users\nabee\AppData\Local\Android\Sdk\cmake\3.10.2.4988404\bin\ninja.exe
+arguments : 
+-C
+C:\Users\nabee\OneDrive\Desktop\boltHacks20\app\.cxx\Debug\6y2r6g2x\arm64-v8a
+native-lib
+jvmArgs : 
+

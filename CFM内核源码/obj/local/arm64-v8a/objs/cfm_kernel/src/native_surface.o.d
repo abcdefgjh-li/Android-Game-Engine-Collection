@@ -1,0 +1,20 @@
+D:/root/nh/CFM内核源码/obj/local/arm64-v8a/objs/cfm_kernel/src/native_surface.o: \
+  D:\root\nh\CFM内核源码\jni\src\native_surface.cpp \
+  D:\root\nh\CFM内核源码\jni\include\include\native_surface.h \
+  D:\root\nh\CFM内核源码\jni\include\include\utils.h \
+  D:\root\nh\CFM内核源码\jni\include\include\shm_open_anon.h \
+  D:\root\nh\CFM内核源码\jni\include\include\aosp_9\native_surface_9.h \
+  D:\root\nh\CFM内核源码\jni\include\include\aosp_10\native_surface_10.h \
+  D:\root\nh\CFM内核源码\jni\include\include\aosp_11\native_surface_11.h \
+  D:\root\nh\CFM内核源码\jni\include\include\aosp_12\native_surface_12.h \
+  D:\root\nh\CFM内核源码\jni\include\include\aosp_12.1\native_surface_12_1.h \
+  D:\root\nh\CFM内核源码\jni\include\include\aosp_13\native_surface_13.h
+D:\root\nh\CFM内核源码\jni\include\include\native_surface.h:
+D:\root\nh\CFM内核源码\jni\include\include\utils.h:
+D:\root\nh\CFM内核源码\jni\include\include\shm_open_anon.h:
+D:\root\nh\CFM内核源码\jni\include\include\aosp_9\native_surface_9.h:
+D:\root\nh\CFM内核源码\jni\include\include\aosp_10\native_surface_10.h:
+D:\root\nh\CFM内核源码\jni\include\include\aosp_11\native_surface_11.h:
+D:\root\nh\CFM内核源码\jni\include\include\aosp_12\native_surface_12.h:
+D:\root\nh\CFM内核源码\jni\include\include\aosp_12.1\native_surface_12_1.h:
+D:\root\nh\CFM内核源码\jni\include\include\aosp_13\native_surface_13.h:

@@ -1,0 +1,81 @@
+{
+  "stringTable": {},
+  "buildFiles": [
+    "C:\\Users\\nabee\\OneDrive\\Desktop\\boltHacks20\\app\\src\\main\\cpp\\CMakeLists.txt",
+    "C:\\Users\\nabee\\OneDrive\\Desktop\\boltHacks20\\app\\src\\main\\cpp\\whale\\CMakeLists.txt",
+    "C:\\Users\\nabee\\OneDrive\\Desktop\\boltHacks20\\app\\src\\main\\cpp\\whale\\src\\assembler\\vixl\\CMakeLists.txt"
+  ],
+  "cleanCommandsComponents": [
+    [
+      "C:\\Users\\nabee\\AppData\\Local\\Android\\Sdk\\cmake\\3.10.2.4988404\\bin\\ninja.exe",
+      "-C",
+      "C:\\Users\\nabee\\OneDrive\\Desktop\\boltHacks20\\app\\.cxx\\Debug\\6y2r6g2x\\arm64-v8a",
+      "clean"
+    ]
+  ],
+  "buildTargetsCommandComponents": [
+    "C:\\Users\\nabee\\AppData\\Local\\Android\\Sdk\\cmake\\3.10.2.4988404\\bin\\ninja.exe",
+    "-C",
+    "C:\\Users\\nabee\\OneDrive\\Desktop\\boltHacks20\\app\\.cxx\\Debug\\6y2r6g2x\\arm64-v8a",
+    "{LIST_OF_TARGETS_TO_BUILD}"
+  ],
+  "libraries": {
+    "whale-Debug-arm64-v8a": {
+      "buildCommandComponents": [
+        "C:\\Users\\nabee\\AppData\\Local\\Android\\Sdk\\cmake\\3.10.2.4988404\\bin\\ninja.exe",
+        "-C",
+        "C:\\Users\\nabee\\OneDrive\\Desktop\\boltHacks20\\app\\.cxx\\Debug\\6y2r6g2x\\arm64-v8a",
+        "whale"
+      ],
+      "buildType": "debug",
+      "abi": "arm64-v8a",
+      "artifactName": "whale",
+      "output": "C:\\Users\\nabee\\OneDrive\\Desktop\\boltHacks20\\app\\.cxx\\Debug\\6y2r6g2x\\arm64-v8a\\whale\\libwhale.a"
+    },
+    "vixl-Debug-arm64-v8a": {
+      "buildCommandComponents": [
+        "C:\\Users\\nabee\\AppData\\Local\\Android\\Sdk\\cmake\\3.10.2.4988404\\bin\\ninja.exe",
+        "-C",
+        "C:\\Users\\nabee\\OneDrive\\Desktop\\boltHacks20\\app\\.cxx\\Debug\\6y2r6g2x\\arm64-v8a",
+        "vixl"
+      ],
+      "buildType": "debug",
+      "abi": "arm64-v8a",
+      "artifactName": "vixl",
+      "output": "C:\\Users\\nabee\\OneDrive\\Desktop\\boltHacks20\\app\\.cxx\\Debug\\6y2r6g2x\\arm64-v8a\\whale\\src\\assembler\\vixl\\libvixl.a"
+    },
+    "native-lib-Debug-arm64-v8a": {
+      "buildCommandComponents": [
+        "C:\\Users\\nabee\\AppData\\Local\\Android\\Sdk\\cmake\\3.10.2.4988404\\bin\\ninja.exe",
+        "-C",
+        "C:\\Users\\nabee\\OneDrive\\Desktop\\boltHacks20\\app\\.cxx\\Debug\\6y2r6g2x\\arm64-v8a",
+        "native-lib"
+      ],
+      "buildType": "debug",
+      "abi": "arm64-v8a",
+      "artifactName": "native-lib",
+      "output": "C:\\Users\\nabee\\OneDrive\\Desktop\\boltHacks20\\app\\build\\intermediates\\cxx\\Debug\\6y2r6g2x\\obj\\arm64-v8a\\libnative-lib.so",
+      "runtimeFiles": []
+    },
+    "native_app_glue-Debug-arm64-v8a": {
+      "buildCommandComponents": [
+        "C:\\Users\\nabee\\AppData\\Local\\Android\\Sdk\\cmake\\3.10.2.4988404\\bin\\ninja.exe",
+        "-C",
+        "C:\\Users\\nabee\\OneDrive\\Desktop\\boltHacks20\\app\\.cxx\\Debug\\6y2r6g2x\\arm64-v8a",
+        "native_app_glue"
+      ],
+      "buildType": "debug",
+      "abi": "arm64-v8a",
+      "artifactName": "native_app_glue",
+      "output": "C:\\Users\\nabee\\OneDrive\\Desktop\\boltHacks20\\app\\.cxx\\Debug\\6y2r6g2x\\arm64-v8a\\libnative_app_glue.a"
+    }
+  },
+  "toolchains": {},
+  "cFileExtensions": [
+    "c"
+  ],
+  "cppFileExtensions": [
+    "cc",
+    "cpp"
+  ]
+}
